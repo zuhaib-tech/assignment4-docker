@@ -11,15 +11,6 @@ docker run --rm -p 8080:80 assignment4-nginx
 
 Open <http://localhost:8080>.
 
-## Publish as a public GitHub repository
+## GitHub repository
 
-Create a new **public** repository on GitHub, then run these commands from this folder (replace `YOUR-USERNAME` with your GitHub username):
-
-```sh
-git init
-git add Dockerfile index.html mysite.conf README.md
-git commit -m "Add Ubuntu NGINX Docker practice"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/assignment4-docker.git
-git push -u origin main
-```
+This project is published at <https://github.com/zuhaib-tech/assignment4-docker>.
